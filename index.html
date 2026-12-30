@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>マジぎりぎりまで牛乳を注ぐ女</title>
+<meta name="description" content="長押しで注ぎ、フチで止める。De Melkmeid · 1658">
+<meta property="og:title" content="マジぎりぎりまで牛乳を注ぐ女">
+<meta property="og:description" content="長押しで注ぎ、フチで止める。De Melkmeid · 1658">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tterabayashi1216-ai.github.io/milkmaid/">
+<meta property="og:site_name" content="マジぎりぎりまで牛乳を注ぐ女">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://tterabayashi1216-ai.github.io/milkmaid/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="フェルメールの『牛乳を注ぐ女』が、鉢のフチぎりぎりまで牛乳を注いでいる">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1b1a17">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23274a78'/><path d='M5 13h22c0 8-4 13-11 13S5 21 5 13z' fill='%23b5673c'/><ellipse cx='16' cy='13' rx='11' ry='3.4' fill='%23fffaf0'/></svg>">
+<link rel="canonical" href="https://tterabayashi1216-ai.github.io/milkmaid/">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Shippori+Mincho:wght@500;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js" } }
+</script>
+</head>
+<body>
+<canvas id="view" aria-label="ゲーム画面"></canvas>
+
+<button id="mute" type="button" aria-pressed="false" aria-label="音を消す">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.500 9.500z"/><path class="on" d="M15 9q2 3 0 6M17.500 6.500q4 5.500 0 11"/><path class="off" d="M15.500 9.500l5 5m0-5l-5 5"/></svg>
+</button>
+
+<section id="title" class="screen">
+  <div class="plate">
+    <h1><span>マジぎりぎりまで</span><span>牛乳を注ぐ女</span></h1>
+    <p class="caption" lang="nl">De Melkmeid · 1658</p>
+    <button id="start" class="btn" type="button" disabled>注ぐ</button>
+  </div>
+</section>
+
+<section id="hud" hidden>
+  <div class="where"><i id="hud-num"></i><b id="hud-name"></b></div>
+  <div class="score" id="hud-score">0</div>
+  <div class="gauge" aria-hidden="true"><div class="air" id="g-air"></div><div class="milk" id="g-milk"></div><div class="rim"></div></div>
+  <p id="hint">長押し</p>
+</section>
+
+<div id="card" hidden><i id="card-num"></i><b id="card-name"></b><small id="card-sub" lang="nl"></small></div>
+<div id="verdict" role="status" aria-live="polite"></div>
+
+<section id="result" class="screen" hidden>
+  <div class="plate">
+    <p class="caption">マジぎりぎりまで牛乳を注ぐ女</p>
+    <p class="total"><span id="r-total">0</span></p>
+    <p class="rank"><i id="r-rank"></i><b id="r-title"></b></p>
+    <ol id="r-list"></ol>
+    <p class="best" id="r-best"></p>
+    <div class="actions">
+      <button id="again" class="btn" type="button">もう一度注ぐ</button>
+      <a id="share" class="btn ghost" target="_blank" rel="noopener">Xでシェア</a>
+    </div>
+  </div>
+</section>
+<p id="fatal" hidden></p>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
